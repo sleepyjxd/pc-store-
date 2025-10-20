@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Gaming PC 1",
+    "description": "High-end gaming PC with RTX 3060",
+    "price": 15000,
+    "image": "https://via.placeholder.com/300x200"
+  },
+  {
+    "id": 2,
+    "name": "Gaming PC 2",
+    "description": "Budget-friendly PC with GTX 1660",
+    "price": 9000,
+    "image": "https://via.placeholder.com/300x200"
+  }
+]
